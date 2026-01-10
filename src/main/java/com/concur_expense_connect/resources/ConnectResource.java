@@ -6,7 +6,6 @@ import com.yammer.metrics.annotation.Timed;
 import org.apache.log4j.Logger;
 import org.mongojack.JacksonDBCollection;
 import org.mongojack.WriteResult;
-import org.omg.CORBA.*;
 
 import javax.ws.rs.Consumes;
 import javax.ws.rs.GET;
