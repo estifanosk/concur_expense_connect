@@ -1,8 +1,8 @@
-package com.gdriveconnect.resources;
+package com.concur_expense_connect.resources;
 
-import com.gdriveconnect.DriveAuth;
-import com.gdriveconnect.DriveService;
-import com.gdriveconnect.representations.User;
+import com.concur_expense_connect.DriveAuth;
+import com.concur_expense_connect.DriveService;
+import com.concur_expense_connect.representations.User;
 import com.google.api.client.googleapis.auth.oauth2.GoogleCredential;
 import com.google.api.services.drive.Drive;
 import com.google.api.services.drive.model.File;

@@ -1,4 +1,4 @@
-package com.gdriveconnect.representations;
+package com.concur_expense_connect.representations;
 
 /**
  * Created by estifanos on 3/7/15.
