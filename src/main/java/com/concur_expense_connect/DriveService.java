@@ -1,25 +1,18 @@
 package com.concur_expense_connect;
 
-/**
- * Created by Estifanos on 3/7/2015.
- */
 import com.google.api.client.googleapis.auth.oauth2.GoogleCredential;
-
 import com.google.api.client.http.HttpTransport;
 import com.google.api.client.http.javanet.NetHttpTransport;
 import com.google.api.client.json.jackson2.JacksonFactory;
-
 import com.google.api.services.drive.Drive;
 import com.google.api.services.drive.model.Channel;
 import org.apache.log4j.Logger;
-import com.concur_expense_connect.representations.User;
 
 import java.io.IOException;
 import java.util.UUID;
-// ...
 
 public class DriveService {
-    // ...
+
     static Logger log = Logger.getLogger(
             DriveService.class.getName());
 
@@ -56,6 +49,4 @@ public class DriveService {
             log.error("Error : unable to setup channel for end point : " + resourceId );
         }
     }
-
-    // ...
 }

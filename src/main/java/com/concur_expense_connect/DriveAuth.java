@@ -13,22 +13,7 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
-// ...
-
 public class DriveAuth {
-
-
-    // Path to client_secrets.json which should contain a JSON document such as:
-    //   {
-    //     "web": {
-    //       "client_id": "[[YOUR_CLIENT_ID]]",
-    //       "client_secret": "[[YOUR_CLIENT_SECRET]]",
-    //       "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-    //       "token_uri": "https://accounts.google.com/o/oauth2/token"
-    //     }
-    //   }
-
-   // private static final String CLIENTSECRETS_LOCATION = "client_secrets.json";
 
     private static final String CLIENT_ID = System.getenv("GOOGLE_CLIENT_ID");
 
@@ -145,30 +130,13 @@ public class DriveAuth {
      */
     static GoogleAuthorizationCodeFlow getFlow() throws IOException {
         if (flow == null) {
-            /*
-            HttpTransport httpTransport = new NetHttpTransport();
-            JacksonFactory jsonFactory = new JacksonFactory();
-            Reader clientSecretReader = new InputStreamReader(DriveAuth.class.getResourceAsStream(CLIENTSECRETS_LOCATION));
-            GoogleClientSecrets clientSecrets =
-                    GoogleClientSecrets.load(jsonFactory,clientSecretReader);
-
-
-            flow =
-                    new GoogleAuthorizationCodeFlow.Builder(httpTransport, jsonFactory, clientSecrets, SCOPES)
-                            .setAccessType("offline").setApprovalPrompt("force").build();
-                    */
-
             HttpTransport httpTransport = new NetHttpTransport();
             JsonFactory jsonFactory = new JacksonFactory();
 
-            GoogleAuthorizationCodeFlow flow = new GoogleAuthorizationCodeFlow.Builder(
+            flow = new GoogleAuthorizationCodeFlow.Builder(
                     httpTransport, jsonFactory, CLIENT_ID, CLIENT_SECRET, SCOPES)
                     .setAccessType("offline")
                     .setApprovalPrompt("auto").build();
-
-
-            return flow;
-
         }
         return flow;
     }
