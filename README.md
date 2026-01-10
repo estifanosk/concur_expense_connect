@@ -1,4 +1,4 @@
-# GDriveConnect
+# Concur Expense Connect
 
 A Dropwizard-based REST service that integrates Google Drive with Concur expense management. Users can authenticate with their Google account, and the service automatically creates a `concur_expense` folder in their Google Drive and monitors it for file changes.
 
@@ -18,7 +18,7 @@ A Dropwizard-based REST service that integrates Google Drive with Concur expense
 
 ## Prerequisites
 
-- Java 7+
+- Java 8+
 - Maven
 - MongoDB
 - Google Cloud Console project with Drive API enabled
@@ -58,7 +58,7 @@ mvn clean package
 ## Run
 
 ```bash
-java -jar target/gdriveconnect-1.0-SNAPSHOT.jar server config.yml
+java -jar target/concur_expense_connect-0.0.1-SNAPSHOT.jar server config.yml
 ```
 
 ## API Endpoints

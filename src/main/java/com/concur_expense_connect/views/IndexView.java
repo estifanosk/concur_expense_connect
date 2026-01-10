@@ -1,9 +1,9 @@
-package com.gdriveconnect.views;
+package com.concur_expense_connect.views;
 
 import java.util.List;
 
 import com.google.common.base.Charsets;
-import com.gdriveconnect.representations.Blog;
+import com.concur_expense_connect.representations.Blog;
 import com.yammer.dropwizard.views.View;
 
 public class IndexView extends View {

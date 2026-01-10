@@ -1,4 +1,4 @@
-package com.gdriveconnect.resources;
+package com.concur_expense_connect.resources;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,7 +12,7 @@ import javax.ws.rs.Produces;
 import javax.ws.rs.core.MediaType;
 import javax.ws.rs.core.Response;
 
-import com.gdriveconnect.representations.Blog;
+import com.concur_expense_connect.representations.Blog;
 import com.yammer.metrics.annotation.Timed;
 import org.mongojack.JacksonDBCollection;
 import org.mongojack.DBCursor;

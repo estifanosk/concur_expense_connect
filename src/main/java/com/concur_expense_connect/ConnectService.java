@@ -1,8 +1,8 @@
-package com.gdriveconnect;
+package com.concur_expense_connect;
 
-import com.gdriveconnect.representations.User;
-import com.gdriveconnect.resources.ConnectResource;
-import com.gdriveconnect.resources.DriveResource;
+import com.concur_expense_connect.representations.User;
+import com.concur_expense_connect.resources.ConnectResource;
+import com.concur_expense_connect.resources.DriveResource;
 import com.google.api.client.googleapis.auth.oauth2.GoogleCredential;
 import com.mongodb.DB;
 import com.mongodb.Mongo;

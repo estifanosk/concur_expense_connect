@@ -1,7 +1,7 @@
-package com.gdriveconnect.resources;
+package com.concur_expense_connect.resources;
 
-import com.gdriveconnect.representations.FileChange;
-import com.gdriveconnect.representations.User;
+import com.concur_expense_connect.representations.FileChange;
+import com.concur_expense_connect.representations.User;
 import com.yammer.metrics.annotation.Timed;
 import org.apache.log4j.Logger;
 import org.mongojack.JacksonDBCollection;

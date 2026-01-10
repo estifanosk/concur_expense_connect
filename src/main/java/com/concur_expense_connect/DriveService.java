@@ -1,4 +1,4 @@
-package com.gdriveconnect;
+package com.concur_expense_connect;
 
 /**
  * Created by Estifanos on 3/7/2015.
@@ -12,7 +12,7 @@ import com.google.api.client.json.jackson2.JacksonFactory;
 import com.google.api.services.drive.Drive;
 import com.google.api.services.drive.model.Channel;
 import org.apache.log4j.Logger;
-import com.gdriveconnect.representations.User;
+import com.concur_expense_connect.representations.User;
 
 import java.io.IOException;
 import java.util.UUID;

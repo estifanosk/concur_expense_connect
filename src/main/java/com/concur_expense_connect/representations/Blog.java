@@ -1,4 +1,4 @@
-package com.gdriveconnect.representations;
+package com.concur_expense_connect.representations;
 
 import java.util.Date;
 

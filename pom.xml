@@ -2,12 +2,12 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.gdriveconnect</groupId>
-  <artifactId>gdriveconnect</artifactId>
+  <groupId>com.concur_expense_connect</groupId>
+  <artifactId>concur_expense_connect</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>gdriveconnect</name>
+  <name>concur_expense_connect</name>
   <url>http://maven.apache.org</url>
 
   <properties>
@@ -76,8 +76,8 @@
 				<artifactId>maven-compiler-plugin</artifactId>
 				<version>3.1</version>
 				<configuration>
-					<source>1.7</source>
-					<target>1.7</target>
+					<source>1.8</source>
+					<target>1.8</target>
 				</configuration>
 			</plugin>
 
@@ -110,7 +110,7 @@
 									implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer" />
 								<transformer
 									implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-									<mainClass>com.gdriveconnect.ConnectService</mainClass>
+									<mainClass>com.concur_expense_connect.ConnectService</mainClass>
 								</transformer>
 							</transformers>
 						</configuration>

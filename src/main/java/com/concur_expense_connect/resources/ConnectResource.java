@@ -1,12 +1,11 @@
-package com.gdriveconnect.resources;
+package com.concur_expense_connect.resources;
 
-import com.gdriveconnect.DriveAuth;
-import com.gdriveconnect.representations.User;
+import com.concur_expense_connect.DriveAuth;
+import com.concur_expense_connect.representations.User;
 import com.yammer.metrics.annotation.Timed;
 import org.apache.log4j.Logger;
 import org.mongojack.JacksonDBCollection;
 import org.mongojack.WriteResult;
-import org.omg.CORBA.*;
 
 import javax.ws.rs.Consumes;
 import javax.ws.rs.GET;
