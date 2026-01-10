@@ -7,5 +7,5 @@ server:
     - type: https
       port: 8443
       keyStorePath: keystore.jks
-      keyStorePassword: concurgdriveconnect
+      keyStorePassword: ${KEYSTORE_PASSWORD}
       validateCerts: false

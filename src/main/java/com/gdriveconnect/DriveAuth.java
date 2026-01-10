@@ -30,9 +30,9 @@ public class DriveAuth {
 
    // private static final String CLIENTSECRETS_LOCATION = "client_secrets.json";
 
-    private static final String CLIENT_ID = "26488588386-46ar9p9pcjvabnucje5glmgscoevgn9s.apps.googleusercontent.com";
+    private static final String CLIENT_ID = System.getenv("GOOGLE_CLIENT_ID");
 
-    private static final String CLIENT_SECRET = "7NvBCpHWEEA-tMyH8VnkxluU";
+    private static final String CLIENT_SECRET = System.getenv("GOOGLE_CLIENT_SECRET");
 
     private static final String REDIRECT_URI = "http://www.concur-gdrive-connect.com:8080/drivecallback";
 

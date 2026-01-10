@@ -49,3 +49,16 @@ atlassian-ide-plugin.xml
 com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
+
+# Sensitive files - never commit
+*.jks
+*.key
+*.pem
+*.p12
+client_secrets.json
+certinfo.txt
+.env
+.env.*
+config.local.yml
+secrets.yml
+credentials.json
