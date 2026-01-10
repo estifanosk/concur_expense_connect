@@ -18,7 +18,7 @@ A Dropwizard-based REST service that integrates Google Drive with Concur expense
 
 ## Prerequisites
 
-- Java 7+
+- Java 8+
 - Maven
 - MongoDB
 - Google Cloud Console project with Drive API enabled
