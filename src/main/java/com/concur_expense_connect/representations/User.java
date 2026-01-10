@@ -4,9 +4,6 @@ import java.util.Date;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import org.hibernate.validator.constraints.NotBlank;
-import org.hibernate.validator.constraints.URL;
-
-import org.mongojack.Id;
 import org.mongojack.ObjectId;
 
 public class User {
@@ -79,7 +76,7 @@ public class User {
     }
 
     public String getDriveResourceId() {
-        return driveRefreshToken;
+        return driveResourceId;
     }
 
     public void setDriveResourceId(String resourceId) {

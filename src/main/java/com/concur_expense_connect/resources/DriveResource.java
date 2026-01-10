@@ -62,14 +62,14 @@ public class DriveResource {
                 collection.updateById(state,foundUser);
             }
 
-            log.info("\n access token : " + credential.getAccessToken());
-            log.info(("\n refresh token:") + credential.getRefreshToken());
-        }
-        catch ( Exception ex){
-            log.error("Error getting credential:" + ex.getMessage());
-        }
+            log.info("access token: " + credential.getAccessToken());
+            log.info("refresh token: " + credential.getRefreshToken());
 
-        return null;
+            return Response.ok("Connected to Google Drive successfully").build();
+        } catch (Exception ex) {
+            log.error("Error getting credential: " + ex.getMessage());
+            return Response.serverError().entity("Failed to connect: " + ex.getMessage()).build();
+        }
     }
 
     /**

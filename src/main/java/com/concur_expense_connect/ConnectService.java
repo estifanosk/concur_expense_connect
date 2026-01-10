@@ -3,7 +3,6 @@ package com.concur_expense_connect;
 import com.concur_expense_connect.representations.User;
 import com.concur_expense_connect.resources.ConnectResource;
 import com.concur_expense_connect.resources.DriveResource;
-import com.google.api.client.googleapis.auth.oauth2.GoogleCredential;
 import com.mongodb.DB;
 import com.mongodb.Mongo;
 import com.yammer.dropwizard.Service;
@@ -13,8 +12,6 @@ import com.yammer.dropwizard.config.Environment;
 import com.yammer.dropwizard.views.ViewBundle;
 import org.mongojack.JacksonDBCollection;
 import org.mongojack.DBCursor;
-import java.util.List;
-import java.util.ArrayList;
 
 public class ConnectService extends Service<ConnectConfiguration> {
 
@@ -40,9 +37,7 @@ public class ConnectService extends Service<ConnectConfiguration> {
         environment.manage(mongoManaged);
         
         environment.addHealthCheck(new MongoHealthCheck(mongo));
-        
-        //environment.addResource(new BlogResource(blogs));
-        //environment.addResource(new IndexResource(blogs));
+
         environment.addResource(new ConnectResource(users));
         environment.addResource(new DriveResource(users));
 
